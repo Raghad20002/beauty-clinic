@@ -1,0 +1,1056 @@
+<t t-name="website.beauty-clinic-1">
+    <t t-call="website.layout">
+        <div id="wrap" class="oe_structure oe_empty">
+            <!-- ══════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════ -->
+            <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+                <div class="container">
+                    <a class="navbar-brand" href="#home">
+                        <img src="assets/logo.jpg" alt="QM Glow Center" class="nav-logo" />
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+                        <i class="bi bi-list text-white fs-3"></i>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navMenu">
+                        <ul class="navbar-nav mx-auto gap-lg-1">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#home" data-i18n="nav.home">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#about" data-i18n="nav.specialist">Specialist</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#treatments" data-i18n="nav.treatments">Treatments</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#packages" data-i18n="nav.packages">Packages</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#results" data-i18n="nav.results">Results</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#international" data-i18n="nav.consult">Online Consult</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a>
+                            </li>
+                        </ul>
+                        <div class="d-flex align-items-center gap-2 ms-lg-3">
+                            <button id="langToggle" class="btn-lang-toggle" onclick="toggleLang()">عربي</button>
+                            <a href="#packages" class="btn-nav-cta" data-i18n="nav.cta">Book Consultation</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+            <section class="hero-section" id="home">
+                <div class="hero-gradient-bg"></div>
+                <div class="container">
+                    <div class="row align-items-center min-vh-100 py-5">
+                        <!-- LEFT: Copy -->
+                        <div class="col-lg-6 hero-copy" data-animate="">
+                            <div class="hero-badge mb-4">
+                                <span class="badge-dot"></span>
+                                <span data-i18n="hero.badge">Certified Aesthetic Specialist</span>
+                            </div>
+                            <h1 class="hero-heading" data-i18n-html="hero.heading">
+            Advanced Skin
+                                
+                                
+                                
+                                <br />&amp; Hair Treatments
+                                
+                                
+                                
+                                <br />
+                                <em>Tailored for You</em>
+                            </h1>
+                            <p class="hero-sub mt-4" data-i18n-html="hero.sub">
+            Personalised treatment plans rooted in clinical expertise.
+                                
+                                
+                                
+                                <br />
+            In-clinic &amp; online consultations available worldwide.
+          
+                            
+                            
+                            
+                            </p>
+                            <div class="d-flex flex-wrap gap-3 mt-5">
+                                <a href="#packages" class="btn-primary-cta" data-i18n="hero.cta1">Book a Consultation</a>
+                                <a href="#treatments" class="btn-outline-cta" data-i18n="hero.cta2">View Treatments</a>
+                            </div>
+                            <div class="hero-trust mt-5 d-flex flex-wrap gap-4">
+                                <div class="trust-stat">
+                                    <span class="trust-num">2,400+</span>
+                                    <span class="trust-label" data-i18n="hero.stat1">Clients Treated</span>
+                                </div>
+                                <div class="trust-divider"></div>
+                                <div class="trust-stat">
+                                    <span class="trust-num">98%</span>
+                                    <span class="trust-label" data-i18n="hero.stat2">Satisfaction Rate</span>
+                                </div>
+                                <div class="trust-divider"></div>
+                                <div class="trust-stat">
+                                    <span class="trust-num">12+</span>
+                                    <span class="trust-label" data-i18n="hero.stat3">Years Expertise</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- RIGHT: Visual -->
+                        <div class="col-lg-6 hero-visual d-flex justify-content-center align-items-center" data-animate="" style="animation-delay:.25s">
+                            <div class="hero-img-wrap">
+                                <img
+              src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=700&amp;q=80&amp;auto=format&amp;fit=crop"
+              alt="Aesthetic skin treatment"
+              class="hero-img"
+            />
+                                <div class="hero-img-badge">
+                                    <i class="bi bi-patch-check-fill text-gold me-2"></i>
+                                    <span data-i18n="hero.badge2">Clinically Proven Protocols</span>
+                                </div>
+                                <div class="hero-img-stat">
+                                    <span class="his-num">4.9 ★</span>
+                                    <span class="his-label" data-i18n="hero.rating">Client Rating</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Scroll indicator -->
+                <div class="hero-scroll-hint">
+                    <span data-i18n="hero.scroll">Scroll</span>
+                    <div class="scroll-bar"></div>
+                </div>
+            </section>
+            <!-- ══════════════════════════════════════
+       TRUST BAR
+  ══════════════════════════════════════ -->
+            <div class="trust-bar">
+                <div class="container">
+                    <div class="trust-bar-inner">
+                        <div class="trust-item">
+                            <i class="bi bi-shield-check me-2"></i>
+                            <span data-i18n="trust.1">Board Certified</span>
+                        </div>
+                        <div class="trust-sep"></div>
+                        <div class="trust-item">
+                            <i class="bi bi-globe2 me-2"></i>
+                            <span data-i18n="trust.2">International Clients</span>
+                        </div>
+                        <div class="trust-sep"></div>
+                        <div class="trust-item">
+                            <i class="bi bi-camera-video me-2"></i>
+                            <span data-i18n="trust.3">Online Consultations</span>
+                        </div>
+                        <div class="trust-sep"></div>
+                        <div class="trust-item">
+                            <i class="bi bi-clipboard2-pulse me-2"></i>
+                            <span data-i18n="trust.4">Personalised Plans</span>
+                        </div>
+                        <div class="trust-sep"></div>
+                        <div class="trust-item">
+                            <i class="bi bi-award me-2"></i>
+                            <span data-i18n="trust.5">Medical-Grade Treatments</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ══════════════════════════════════════
+       ABOUT / SPECIALIST
+  ══════════════════════════════════════ -->
+            <section class="section-light" id="about">
+                <div class="container">
+                    <div class="row align-items-center g-5">
+                        <!-- Visual -->
+                        <div class="col-lg-5" data-animate="">
+                            <div class="specialist-visual">
+                                <div class="spec-img-frame">
+                                    <img
+                src="assets/specialist.png"
+                alt="QM Glow Specialist"
+                class="spec-img"
+              />
+                                </div>
+                                <div class="spec-credential-card">
+                                    <i class="bi bi-award-fill text-gold fs-4 mb-2"></i>
+                                    <p class="fw-semibold mb-0 small" data-i18n="about.cert">Board Certified</p>
+                                    <p class="text-muted-light mb-0" style="font-size:.75rem" data-i18n="about.certSub">Aesthetic Specialist</p>
+                                </div>
+                                <div class="spec-exp-card">
+                                    <span class="spec-exp-num">8+</span>
+                                    <span class="spec-exp-label" data-i18n="about.years">Years of Practice</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Copy -->
+                        <div class="col-lg-7" data-animate="" style="animation-delay:.15s">
+                            <p class="eyebrow" data-i18n="about.eyebrow">The Specialist</p>
+                            <h2 class="section-heading" data-i18n-html="about.heading">Science-Led Aesthetics.
+                                
+                                
+                                
+                                <br />
+                                <em>Visible, Lasting Results.</em>
+                            </h2>
+                            <p class="section-body mt-3" data-i18n="about.body1">QM Glow Center is built on one principle: every concern has a root cause. Before any treatment begins, a thorough clinical assessment is conducted to understand your unique skin and hair biology — ensuring every protocol is precisely targeted, not generic.</p>
+                            <p class="section-body" data-i18n="about.body2">With over a decade of clinical practice, advanced international certifications, and a focus on evidence-based medicine, QM Glow Center bridges the gap between luxury aesthetics and medical-grade care.</p>
+                            <div class="spec-features mt-4">
+                                <div class="spec-feature">
+                                    <div class="sf-icon">
+                                        <i class="bi bi-microscope"></i>
+                                    </div>
+                                    <div>
+                                        <p class="sf-title mb-0" data-i18n="about.f1title">Clinical Skin &amp; Hair Analysis</p>
+                                        <p class="sf-body mb-0" data-i18n="about.f1body">Advanced diagnostic tools before every treatment plan</p>
+                                    </div>
+                                </div>
+                                <div class="spec-feature">
+                                    <div class="sf-icon">
+                                        <i class="bi bi-file-medical"></i>
+                                    </div>
+                                    <div>
+                                        <p class="sf-title mb-0" data-i18n="about.f2title">Personalised Protocols</p>
+                                        <p class="sf-body mb-0" data-i18n="about.f2body">No templates — every plan is unique to your biology</p>
+                                    </div>
+                                </div>
+                                <div class="spec-feature">
+                                    <div class="sf-icon">
+                                        <i class="bi bi-globe2"></i>
+                                    </div>
+                                    <div>
+                                        <p class="sf-title mb-0" data-i18n="about.f3title">International Expertise</p>
+                                        <p class="sf-body mb-0" data-i18n="about.f3body">Serving clients globally via secure online consultations</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ══════════════════════════════════════
+       TREATMENTS
+  ══════════════════════════════════════ -->
+            <section class="section-dark" id="treatments">
+                <div class="container">
+                    <div class="text-center mb-5" data-animate="">
+                        <p class="eyebrow" data-i18n="treat.eyebrow">What We Treat</p>
+                        <h2 class="section-heading" data-i18n-html="treat.heading">Skin &amp; Hair 
+                            
+                            
+                            
+                            <em>Treatment Expertise</em>
+                        </h2>
+                        <p class="section-body mx-auto" style="max-width:520px" data-i18n="treat.sub">Medical-grade treatments delivered with precision and care, for visible results that last.</p>
+                    </div>
+                    <!-- Tabs -->
+                    <ul class="treatment-tabs nav justify-content-center mb-5" data-animate="">
+                        <li class="nav-item">
+                            <button class="treat-tab active" data-target="skin-tab">
+                                <i class="bi bi-droplet-half me-2"></i>
+                                <span data-i18n="treat.tabSkin">Skin Treatments</span>
+                            </button>
+                        </li>
+                        <li class="nav-item">
+                            <button class="treat-tab" data-target="hair-tab">
+                                <i class="bi bi-person-bounding-box me-2"></i>
+                                <span data-i18n="treat.tabHair">Hair Treatments</span>
+                            </button>
+                        </li>
+                    </ul>
+                    <!-- Skin -->
+                    <div class="treatment-panel active" id="skin-tab">
+                        <div class="row g-4">
+                            <div class="col-md-6 col-lg-4" data-animate="">
+                                <div class="treat-card">
+                                    <div class="treat-icon">
+                                        <i class="bi bi-stars"></i>
+                                    </div>
+                                    <h5 class="treat-title" data-i18n="skin.1.title">Skin Rejuvenation</h5>
+                                    <p class="treat-body" data-i18n="skin.1.body">Microneedling, RF therapy, and custom serums combined into a comprehensive protocol for radiant, revitalised skin.</p>
+                                    <a href="#packages" class="treat-link">
+                                        <span data-i18n="treat.viewPkg">View Packages</span>
+                                        <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4" data-animate="" style="animation-delay:.08s">
+                                <div class="treat-card treat-featured">
+                                    <div class="treat-badge" data-i18n="treat.mostReq">Most Requested</div>
+                                    <div class="treat-icon">
+                                        <i class="bi bi-brightness-high"></i>
+                                    </div>
+                                    <h5 class="treat-title" data-i18n="skin.2.title">Acne &amp; Pigmentation</h5>
+                                    <p class="treat-body" data-i18n="skin.2.body">Root-cause acne protocols and advanced pigmentation correction — hormonal, post-inflammatory, and melasma.</p>
+                                    <a href="#packages" class="treat-link">
+                                        <span data-i18n="treat.viewPkg">View Packages</span>
+                                        <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4" data-animate="" style="animation-delay:.16s">
+                                <div class="treat-card">
+                                    <div class="treat-icon">
+                                        <i class="bi bi-lightning-charge"></i>
+                                    </div>
+                                    <h5 class="treat-title" data-i18n="skin.3.title">Laser Treatments</h5>
+                                    <p class="treat-body" data-i18n="skin.3.body">Precision laser for pigmentation, vascular lesions, scarring, and resurfacing — zero-downtime protocols available.</p>
+                                    <a href="#packages" class="treat-link">
+                                        <span data-i18n="treat.viewPkg">View Packages</span>
+                                        <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4" data-animate="" style="animation-delay:.04s">
+                                <div class="treat-card">
+                                    <div class="treat-icon">
+                                        <i class="bi bi-activity"></i>
+                                    </div>
+                                    <h5 class="treat-title" data-i18n="skin.4.title">Anti-Ageing</h5>
+                                    <p class="treat-body" data-i18n="skin.4.body">Collagen induction, dermal fillers, and Botox — delivering natural, refreshed results with expert clinical precision.</p>
+                                    <a href="#packages" class="treat-link">
+                                        <span data-i18n="treat.viewPkg">View Packages</span>
+                                        <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4" data-animate="" style="animation-delay:.12s">
+                                <div class="treat-card">
+                                    <div class="treat-icon">
+                                        <i class="bi bi-shield-check"></i>
+                                    </div>
+                                    <h5 class="treat-title" data-i18n="skin.5.title">Chemical Peels</h5>
+                                    <p class="treat-body" data-i18n="skin.5.body">Medical-grade superficial, medium, and deep peels customised to your skin type, tone, and target concern.</p>
+                                    <a href="#packages" class="treat-link">
+                                        <span data-i18n="treat.viewPkg">View Packages</span>
+                                        <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4" data-animate="" style="animation-delay:.2s">
+                                <div class="treat-card">
+                                    <div class="treat-icon">
+                                        <i class="bi bi-droplet"></i>
+                                    </div>
+                                    <h5 class="treat-title" data-i18n="skin.6.title">Hydration &amp; Glow</h5>
+                                    <p class="treat-body" data-i18n="skin.6.body">IV skin boosters, medical-grade hydration therapy, and bespoke glow protocols for deep, lasting luminosity.</p>
+                                    <a href="#packages" class="treat-link">
+                                        <span data-i18n="treat.viewPkg">View Packages</span>
+                                        <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Hair -->
+                    <div class="treatment-panel" id="hair-tab">
+                        <div class="row g-4">
+                            <div class="col-md-6 col-lg-4" data-animate="">
+                                <div class="treat-card">
+                                    <div class="treat-icon">
+                                        <i class="bi bi-person-check"></i>
+                                    </div>
+                                    <h5 class="treat-title" data-i18n="hair.1.title">Hair Loss Analysis</h5>
+                                    <p class="treat-body" data-i18n="hair.1.body">Comprehensive trichological assessment to identify the clinical cause of your hair thinning or loss before any treatment begins.</p>
+                                    <a href="#packages" class="treat-link">
+                                        <span data-i18n="treat.viewPkg">View Packages</span>
+                                        <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4" data-animate="" style="animation-delay:.08s">
+                                <div class="treat-card treat-featured">
+                                    <div class="treat-badge" data-i18n="treat.topResult">Top Result</div>
+                                    <div class="treat-icon">
+                                        <i class="bi bi-stars"></i>
+                                    </div>
+                                    <h5 class="treat-title" data-i18n="hair.2.title">PRP Hair Restoration</h5>
+                                    <p class="treat-body" data-i18n="hair.2.body">Platelet-Rich Plasma therapy to stimulate follicle regeneration and halt progressive hair loss — clinically proven results.</p>
+                                    <a href="#packages" class="treat-link">
+                                        <span data-i18n="treat.viewPkg">View Packages</span>
+                                        <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4" data-animate="" style="animation-delay:.16s">
+                                <div class="treat-card">
+                                    <div class="treat-icon">
+                                        <i class="bi bi-arrows-expand"></i>
+                                    </div>
+                                    <h5 class="treat-title" data-i18n="hair.3.title">Scalp Rejuvenation</h5>
+                                    <p class="treat-body" data-i18n="hair.3.body">Targeted scalp micronutrient infusion, exfoliation, and circulation protocols to create the optimal environment for hair growth.</p>
+                                    <a href="#packages" class="treat-link">
+                                        <span data-i18n="treat.viewPkg">View Packages</span>
+                                        <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4" data-animate="" style="animation-delay:.04s">
+                                <div class="treat-card">
+                                    <div class="treat-icon">
+                                        <i class="bi bi-capsule"></i>
+                                    </div>
+                                    <h5 class="treat-title" data-i18n="hair.4.title">Mesotherapy</h5>
+                                    <p class="treat-body" data-i18n="hair.4.body">Direct delivery of vitamins, minerals, and growth factors to the scalp for accelerated hair density and vitality.</p>
+                                    <a href="#packages" class="treat-link">
+                                        <span data-i18n="treat.viewPkg">View Packages</span>
+                                        <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4" data-animate="" style="animation-delay:.12s">
+                                <div class="treat-card">
+                                    <div class="treat-icon">
+                                        <i class="bi bi-clipboard2-pulse"></i>
+                                    </div>
+                                    <h5 class="treat-title" data-i18n="hair.5.title">Hair Growth Programme</h5>
+                                    <p class="treat-body" data-i18n="hair.5.body">A structured multi-session plan combining clinical treatments, home protocols, and regular monitoring for measurable regrowth.</p>
+                                    <a href="#packages" class="treat-link">
+                                        <span data-i18n="treat.viewPkg">View Packages</span>
+                                        <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4" data-animate="" style="animation-delay:.2s">
+                                <div class="treat-card">
+                                    <div class="treat-icon">
+                                        <i class="bi bi-camera-video"></i>
+                                    </div>
+                                    <h5 class="treat-title" data-i18n="hair.6.title">Online Hair Consultation</h5>
+                                    <p class="treat-body" data-i18n="hair.6.body">Expert hair and scalp assessment via secure video for international clients — complete with a detailed personalised treatment plan.</p>
+                                    <a href="#packages" class="treat-link">
+                                        <span data-i18n="treat.viewPkg">View Packages</span>
+                                        <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ══════════════════════════════════════
+       PACKAGES &amp; PRICING
+  ══════════════════════════════════════ -->
+            <section class="section-light" id="packages">
+                <div class="container">
+                    <div class="text-center mb-5" data-animate="">
+                        <p class="eyebrow" data-i18n="pkg.eyebrow">Packages &amp; Pricing</p>
+                        <h2 class="section-heading" data-i18n-html="pkg.heading">Choose Your 
+                            
+                            
+                            
+                            <em>Treatment Plan</em>
+                        </h2>
+                        <p class="section-body mx-auto" style="max-width:500px" data-i18n="pkg.sub">Transparent pricing with no hidden costs. Every package includes a specialist assessment and a personalised protocol.</p>
+                    </div>
+                    <div class="row g-4 justify-content-center">
+                        <!-- Quick Correction Session -->
+                        <div class="col-md-6 col-lg-4" data-animate="">
+                            <div class="pkg-card">
+                                <div class="pkg-header">
+                                    <div class="pkg-icon">
+                                        <i class="bi bi-check-circle"></i>
+                                    </div>
+                                    <h5 class="pkg-name" data-i18n="pkg1.name">Quick Correction Session</h5>
+                                    <p class="pkg-duration">
+                                        <i class="bi bi-clock me-1"></i>
+                                        <span data-i18n="pkg1.duration">25 minutes</span>
+                                    </p>
+                                    <p class="pkg-desc" data-i18n="pkg1.desc">A focused session to correct your current routine, answer your questions, and get you on the right track fast.</p>
+                                </div>
+                                <div class="pkg-price-wrap">
+                                    <span class="pkg-currency">$</span>
+                                    <span class="pkg-price">49</span>
+                                </div>
+                                <ul class="pkg-features">
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg1.f1">Error correction</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg1.f2">Routine review</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg1.f3">Answer your questions</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg1.f4">Guide to the right path</span>
+                                    </li>
+                                </ul>
+                                <a href="#contact" class="pkg-btn" data-i18n="pkg.bookNow">Book Now</a>
+                            </div>
+                        </div>
+                        <!-- Full Treatment Consultation -->
+                        <div class="col-md-6 col-lg-4" data-animate="" style="animation-delay:.1s">
+                            <div class="pkg-card pkg-featured">
+                                <div class="pkg-ribbon" data-i18n="pkg.popular">Most Popular</div>
+                                <div class="pkg-header">
+                                    <div class="pkg-icon">
+                                        <i class="bi bi-clipboard2-pulse"></i>
+                                    </div>
+                                    <h5 class="pkg-name" data-i18n="pkg2.name">Full Treatment Consultation</h5>
+                                    <p class="pkg-duration">
+                                        <i class="bi bi-clock me-1"></i>
+                                        <span data-i18n="pkg2.duration">40 minutes</span>
+                                    </p>
+                                    <p class="pkg-desc" data-i18n="pkg2.desc">A comprehensive assessment to identify the root cause and build your complete internal and external treatment plan.</p>
+                                </div>
+                                <div class="pkg-price-wrap">
+                                    <span class="pkg-currency">$</span>
+                                    <span class="pkg-price">99</span>
+                                </div>
+                                <ul class="pkg-features">
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg2.f1">Complete skin/hair analysis</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg2.f2">Identify root cause</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg2.f3">Internal + external treatment plan</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg2.f4">Home &amp; pharmacy routine</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg2.f5">Error correction</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg2.f6">Post-consultation follow-up</span>
+                                    </li>
+                                </ul>
+                                <a href="#contact" class="pkg-btn pkg-btn-featured" data-i18n="pkg.bookNow">Book Now</a>
+                            </div>
+                        </div>
+                        <!-- VIP Treatment &amp; Follow-up -->
+                        <div class="col-md-6 col-lg-4" data-animate="" style="animation-delay:.2s">
+                            <div class="pkg-card pkg-vip">
+                                <div class="pkg-ribbon pkg-ribbon-gold">VIP</div>
+                                <div class="pkg-header">
+                                    <div class="pkg-icon">
+                                        <i class="bi bi-crown"></i>
+                                    </div>
+                                    <h5 class="pkg-name" data-i18n="pkg3.name">VIP Treatment &amp; Follow-up Program</h5>
+                                    <p class="pkg-duration">
+                                        <i class="bi bi-clock me-1"></i>
+                                        <span data-i18n="pkg3.duration">First session 60 min + continuous follow-up</span>
+                                    </p>
+                                    <p class="pkg-desc" data-i18n="pkg3.desc">The complete experience — a deep-dive consultation plus ongoing personalised support until you reach your goals.</p>
+                                </div>
+                                <div class="pkg-price-wrap">
+                                    <span class="pkg-currency">$</span>
+                                    <span class="pkg-price">199</span>
+                                </div>
+                                <ul class="pkg-features">
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg3.f1">Everything in the full consultation</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg3.f2">Fully customized treatment plan</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg3.f3">Direct weekly follow-up</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg3.f4">Continuous adjustment</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg3.f5">Priority response</span>
+                                    </li>
+                                    <li>
+                                        <i class="bi bi-check2"></i>
+                                        <span data-i18n="pkg3.f6">Complete support</span>
+                                    </li>
+                                </ul>
+                                <a href="#contact" class="pkg-btn pkg-btn-vip" data-i18n="pkg.bookNow">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-center mt-4 text-muted-light small" data-animate="" data-i18n="pkg.note">All consultations are conducted online via secure video call. Available worldwide.</p>
+                </div>
+            </section>
+            <!-- ══════════════════════════════════════
+       RESULTS
+  ══════════════════════════════════════ -->
+            <section class="section-dark" id="results">
+                <div class="container">
+                    <div class="text-center mb-5" data-animate="">
+                        <p class="eyebrow" data-i18n="results.eyebrow">Clinical Results</p>
+                        <h2 class="section-heading" data-i18n-html="results.heading">Real Transformations.
+                            
+                            
+                            
+                            <br />
+                            <em>Real Clients.</em>
+                        </h2>
+                        <p class="section-body mx-auto" style="max-width:480px" data-i18n="results.sub">Every result is documented, monitored, and validated. No filters, no staging — just clinical excellence.</p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-sm-6 col-lg-3" data-animate="">
+                            <div class="result-card">
+                                <div class="result-img ri-1">
+                                    <div class="result-labels">
+                                        <span class="rl-before" data-i18n="results.before">Before</span>
+                                        <span class="rl-after" data-i18n="results.after">After</span>
+                                    </div>
+                                    <div class="result-info">
+                                        <p class="ri-treatment" data-i18n="results.t1">Acne &amp; Pigmentation</p>
+                                        <p class="ri-sessions" data-i18n="results.s1">6 sessions · 12 weeks</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-3" data-animate="" style="animation-delay:.1s">
+                            <div class="result-card">
+                                <div class="result-img ri-2">
+                                    <div class="result-labels">
+                                        <span class="rl-before" data-i18n="results.before">Before</span>
+                                        <span class="rl-after" data-i18n="results.after">After</span>
+                                    </div>
+                                    <div class="result-info">
+                                        <p class="ri-treatment" data-i18n="results.t2">Skin Rejuvenation</p>
+                                        <p class="ri-sessions" data-i18n="results.s2">4 sessions · 8 weeks</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-3" data-animate="" style="animation-delay:.2s">
+                            <div class="result-card">
+                                <div class="result-img ri-3">
+                                    <div class="result-labels">
+                                        <span class="rl-before" data-i18n="results.before">Before</span>
+                                        <span class="rl-after" data-i18n="results.after">After</span>
+                                    </div>
+                                    <div class="result-info">
+                                        <p class="ri-treatment" data-i18n="results.t3">PRP Hair Restoration</p>
+                                        <p class="ri-sessions" data-i18n="results.s3">4 sessions · 16 weeks</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-3" data-animate="" style="animation-delay:.3s">
+                            <div class="result-card">
+                                <div class="result-img ri-4">
+                                    <div class="result-labels">
+                                        <span class="rl-before" data-i18n="results.before">Before</span>
+                                        <span class="rl-after" data-i18n="results.after">After</span>
+                                    </div>
+                                    <div class="result-info">
+                                        <p class="ri-treatment" data-i18n="results.t4">Anti-Ageing Protocol</p>
+                                        <p class="ri-sessions" data-i18n="results.s4">3 sessions · 6 weeks</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center mt-5" data-animate="">
+                        <a href="#contact" class="btn-primary-cta" data-i18n="results.cta">Book Your Consultation</a>
+                    </div>
+                </div>
+            </section>
+            <!-- ══════════════════════════════════════
+       TESTIMONIALS
+  ══════════════════════════════════════ -->
+            <section class="section-light" id="testimonials">
+                <div class="container">
+                    <div class="text-center mb-5" data-animate="">
+                        <p class="eyebrow" data-i18n="testi.eyebrow">Client Testimonials</p>
+                        <h2 class="section-heading" data-i18n-html="testi.heading">Trusted by Clients 
+                            
+                            
+                            
+                            <em>Worldwide</em>
+                        </h2>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6" data-animate="">
+                            <div class="review-card">
+                                <div class="rc-stars mb-3">★★★★★</div>
+                                <p class="rc-text" data-i18n="testi.r1.text">"After 8 years of acne and failed treatments, QM Glow was the first specialist who actually found the root cause. 6 sessions later — my skin is completely clear. Life-changing."</p>
+                                <div class="rc-author">
+                                    <div class="rc-avatar">R</div>
+                                    <div>
+                                        <p class="rc-name mb-0" data-i18n="testi.r1.name">Rania A.</p>
+                                        <p class="rc-role mb-0" data-i18n="testi.r1.role">Acne &amp; Pigmentation Programme — Dubai</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6" data-animate="" style="animation-delay:.1s">
+                            <div class="review-card review-featured">
+                                <div class="rc-stars mb-3">★★★★★</div>
+                                <p class="rc-text" data-i18n="testi.r2.text">"I booked an online consultation from London — the process was seamless. The personalised plan I received was more detailed than anything I've had in-person. Truly exceptional expertise."</p>
+                                <div class="rc-author">
+                                    <div class="rc-avatar">L</div>
+                                    <div>
+                                        <p class="rc-name mb-0" data-i18n="testi.r2.name">Layla K.</p>
+                                        <p class="rc-role mb-0" data-i18n="testi.r2.role">Online Consultation + Skin Programme — UK</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6" data-animate="" style="animation-delay:.05s">
+                            <div class="review-card">
+                                <div class="rc-stars mb-3">★★★★★</div>
+                                <p class="rc-text" data-i18n="testi.r3.text">"The PRP hair programme gave me results I genuinely didn't believe were possible. My hair is visibly thicker after just 4 sessions. The specialist's knowledge is unmatched."</p>
+                                <div class="rc-author">
+                                    <div class="rc-avatar">K</div>
+                                    <div>
+                                        <p class="rc-name mb-0" data-i18n="testi.r3.name">Khalid M.</p>
+                                        <p class="rc-role mb-0" data-i18n="testi.r3.role">PRP Hair Restoration — Kuwait</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6" data-animate="" style="animation-delay:.15s">
+                            <div class="review-card">
+                                <div class="rc-stars mb-3">★★★★★</div>
+                                <p class="rc-text" data-i18n="testi.r4.text">"A truly medical-grade experience in a luxury setting. The VIP programme addressed my skin and hair simultaneously. I've never felt more confident or more cared for."</p>
+                                <div class="rc-author">
+                                    <div class="rc-avatar">N</div>
+                                    <div>
+                                        <p class="rc-name mb-0" data-i18n="testi.r4.name">Nour H.</p>
+                                        <p class="rc-role mb-0" data-i18n="testi.r4.role">VIP Programme — Saudi Arabia</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ══════════════════════════════════════
+       INTERNATIONAL / ONLINE CONSULT
+  ══════════════════════════════════════ -->
+            <section class="section-international" id="international">
+                <div class="container">
+                    <div class="row align-items-center g-5">
+                        <div class="col-lg-6" data-animate="">
+                            <p class="eyebrow eyebrow-light" data-i18n="intl.eyebrow">For International Clients</p>
+                            <h2 class="section-heading text-white" data-i18n-html="intl.heading">Expert Care.
+                                
+                                
+                                
+                                <br />
+                                <em>No Matter Where You Are.</em>
+                            </h2>
+                            <p class="section-body text-white-70 mt-3" data-i18n="intl.body">Based anywhere in the world? Our secure online consultation service brings QM Glow Center's clinical expertise directly to you. Receive a full specialist assessment, a written personalised treatment plan, and ongoing support — from anywhere.</p>
+                            <div class="intl-steps mt-4">
+                                <div class="intl-step">
+                                    <div class="step-num">01</div>
+                                    <div>
+                                        <p class="step-title mb-0" data-i18n="intl.s1title">Book your session online</p>
+                                        <p class="step-body mb-0" data-i18n="intl.s1body">Select a date and time that works for your timezone</p>
+                                    </div>
+                                </div>
+                                <div class="intl-step">
+                                    <div class="step-num">02</div>
+                                    <div>
+                                        <p class="step-title mb-0" data-i18n="intl.s2title">Connect via secure video call</p>
+                                        <p class="step-body mb-0" data-i18n="intl.s2body">45-minute specialist consultation with clinical assessment</p>
+                                    </div>
+                                </div>
+                                <div class="intl-step">
+                                    <div class="step-num">03</div>
+                                    <div>
+                                        <p class="step-title mb-0" data-i18n="intl.s3title">Receive your personalised plan</p>
+                                        <p class="step-body mb-0" data-i18n="intl.s3body">Detailed written protocol with treatment and home-care recommendations</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="#contact" class="btn-primary-cta mt-4 d-inline-block" data-i18n="intl.cta">Book Online Consultation</a>
+                        </div>
+                        <div class="col-lg-6 d-flex justify-content-center" data-animate="" style="animation-delay:.2s">
+                            <div class="intl-globe-visual">
+                                <div class="globe-ring globe-ring-1"></div>
+                                <div class="globe-ring globe-ring-2"></div>
+                                <div class="globe-ring globe-ring-3"></div>
+                                <div class="globe-core">
+                                    <i class="bi bi-globe2"></i>
+                                    <p class="globe-label" data-i18n="intl.worldwide">Worldwide</p>
+                                </div>
+                                <div class="globe-dot gd-1">
+                                    <span>UK</span>
+                                </div>
+                                <div class="globe-dot gd-2">
+                                    <span>UAE</span>
+                                </div>
+                                <div class="globe-dot gd-3">
+                                    <span>KSA</span>
+                                </div>
+                                <div class="globe-dot gd-4">
+                                    <span>Kuwait</span>
+                                </div>
+                                <div class="globe-dot gd-5">
+                                    <span>USA</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ══════════════════════════════════════
+       CONTACT / BOOKING
+  ══════════════════════════════════════ -->
+            <section class="section-light" id="contact">
+                <div class="container">
+                    <div class="row g-5 align-items-start">
+                        <!-- Info -->
+                        <div class="col-lg-5" data-animate="">
+                            <p class="eyebrow" data-i18n="contact.eyebrow">Get In Touch</p>
+                            <h2 class="section-heading" data-i18n-html="contact.heading">Book Your 
+                                
+                                
+                                
+                                <em>Consultation</em>
+                            </h2>
+                            <p class="section-body mt-3" data-i18n="contact.body">Whether you're booking in-person or online, the first step is a specialist consultation. Fill in the form and we'll confirm your appointment within 24 hours.</p>
+                            <div class="contact-details mt-4">
+                                <div class="cd-item">
+                                    <div class="cd-icon">
+                                        <i class="bi bi-geo-alt-fill"></i>
+                                    </div>
+                                    <div>
+                                        <p class="cd-label mb-0" data-i18n="contact.loc">Location</p>
+                                        <p class="cd-val mb-0" data-i18n="contact.locVal">QM Glow Center, London, UK</p>
+                                    </div>
+                                </div>
+                                <div class="cd-item">
+                                    <div class="cd-icon">
+                                        <i class="bi bi-telephone-fill"></i>
+                                    </div>
+                                    <div>
+                                        <p class="cd-label mb-0" data-i18n="contact.phone">Phone &amp; WhatsApp</p>
+                                        <p class="cd-val mb-0">+44 (0) 20 1234 5678</p>
+                                    </div>
+                                </div>
+                                <div class="cd-item">
+                                    <div class="cd-icon">
+                                        <i class="bi bi-envelope-fill"></i>
+                                    </div>
+                                    <div>
+                                        <p class="cd-label mb-0" data-i18n="contact.email">Email</p>
+                                        <p class="cd-val mb-0">hello@qmglowcenter.com</p>
+                                    </div>
+                                </div>
+                                <div class="cd-item">
+                                    <div class="cd-icon">
+                                        <i class="bi bi-clock-fill"></i>
+                                    </div>
+                                    <div>
+                                        <p class="cd-label mb-0" data-i18n="contact.hours">Hours</p>
+                                        <p class="cd-val mb-0" data-i18n="contact.hoursVal">Monday – Saturday: 9:00 AM – 7:00 PM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Form -->
+                        <div class="col-lg-7" data-animate="" style="animation-delay:.15s">
+                            <div id="bookingForm" class="booking-form" >
+                                <div class="row g-3">
+                                    <div class="col-sm-6">
+                                        <label class="form-lbl" data-i18n="form.name">Full Name *</label>
+                                        <input type="text" class="form-fld" data-i18n-ph="form.namePh" placeholder="Your full name" required="required" />
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-lbl" data-i18n="form.phone">Phone / WhatsApp *</label>
+                                        <input type="tel" class="form-fld" placeholder="+44 000 000 0000" required="required" />
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-lbl" data-i18n="form.email">Email Address *</label>
+                                        <input type="email" class="form-fld" data-i18n-ph="form.emailPh" placeholder="you@example.com" required="required" />
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-lbl" data-i18n="form.country">Country</label>
+                                        <input type="text" class="form-fld" data-i18n-ph="form.countryPh" placeholder="Your country" />
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-lbl" data-i18n="form.type">Consultation Type *</label>
+                                        <select class="form-fld">
+                                            <option value="" disabled="disabled" selected="selected" data-i18n="form.typeDefault">Select type</option>
+                                            <option value="" data-i18n="form.typeIn">In-Person Consultation</option>
+                                            <option value="" data-i18n="form.typeOnline">Online Consultation (Video)</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-lbl" data-i18n="form.date">Preferred Date</label>
+                                        <input type="date" class="form-fld" />
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-lbl" data-i18n="form.interest">Treatment Interest</label>
+                                        <select class="form-fld">
+                                            <option value="" disabled="disabled" selected="selected" data-i18n="form.interestDefault">What concerns you most?</option>
+                                            <optgroup data-i18n-label="form.skin" label="Skin">
+                                                <option value="" data-i18n="form.i1">Acne &amp; Pigmentation</option>
+                                                <option value="" data-i18n="form.i2">Skin Rejuvenation</option>
+                                                <option value="" data-i18n="form.i3">Anti-Ageing</option>
+                                                <option value="" data-i18n="form.i4">Laser Treatments</option>
+                                                <option value="" data-i18n="form.i5">Chemical Peels</option>
+                                                <option value="" data-i18n="form.i6">Hydration &amp; Glow</option>
+                                            </optgroup>
+                                            <optgroup data-i18n-label="form.hair" label="Hair">
+                                                <option value="" data-i18n="form.i7">Hair Loss &amp; Thinning</option>
+                                                <option value="" data-i18n="form.i8">PRP Hair Restoration</option>
+                                                <option value="" data-i18n="form.i9">Scalp Concerns</option>
+                                                <option value="" data-i18n="form.i10">Hair Growth Programme</option>
+                                            </optgroup>
+                                            <option value="" data-i18n="form.i11">Not sure — I need guidance</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-lbl" data-i18n="form.concern">Tell Us About Your Concern</label>
+                                        <textarea class="form-fld" rows="4" data-i18n-ph="form.concernPh" placeholder="Briefly describe your skin or hair concern and your goals..."></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn-primary-cta w-100 text-center" id="submitBtn" style="border:none;cursor:pointer;" data-i18n="form.submit">
+                  Submit Booking Request
+                </button>
+                                    </div>
+                                    <div class="col-12" id="formMsg" style="display:none"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+            <footer class="site-footer">
+                <div class="container">
+                    <div class="row g-4 mb-5">
+                        <div class="col-lg-4">
+                            <a href="#home" class="d-inline-block mb-3">
+                                <img src="assets/logo.jpg" alt="QM Glow Center" class="footer-logo" />
+                            </a>
+                            <p class="footer-body" data-i18n="footer.body">Advanced aesthetic treatments for skin and hair, delivered by a certified specialist. In-clinic and worldwide online consultations.</p>
+                            <div class="footer-socials mt-3">
+                                <a href="#" class="fs-link" aria-label="Instagram">
+                                    <i class="bi bi-instagram"></i>
+                                </a>
+                                <a href="#" class="fs-link" aria-label="Facebook">
+                                    <i class="bi bi-facebook"></i>
+                                </a>
+                                <a href="#" class="fs-link" aria-label="TikTok">
+                                    <i class="bi bi-tiktok"></i>
+                                </a>
+                                <a href="#" class="fs-link" aria-label="WhatsApp">
+                                    <i class="bi bi-whatsapp"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-2 offset-lg-1">
+                            <h6 class="footer-heading" data-i18n="footer.h1">Treatments</h6>
+                            <ul class="footer-nav">
+                                <li>
+                                    <a href="#treatments" data-i18n="skin.1.title">Skin Rejuvenation</a>
+                                </li>
+                                <li>
+                                    <a href="#treatments" data-i18n="skin.2.title">Acne &amp; Pigmentation</a>
+                                </li>
+                                <li>
+                                    <a href="#treatments" data-i18n="skin.3.title">Laser Treatments</a>
+                                </li>
+                                <li>
+                                    <a href="#treatments" data-i18n="skin.4.title">Anti-Ageing</a>
+                                </li>
+                                <li>
+                                    <a href="#treatments" data-i18n="hair.2.title">PRP Hair Restoration</a>
+                                </li>
+                                <li>
+                                    <a href="#treatments" data-i18n="hair.5.title">Hair Growth Programme</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-sm-6 col-lg-2">
+                            <h6 class="footer-heading" data-i18n="footer.h2">Clinic</h6>
+                            <ul class="footer-nav">
+                                <li>
+                                    <a href="#about" data-i18n="about.eyebrow">The Specialist</a>
+                                </li>
+                                <li>
+                                    <a href="#packages" data-i18n="nav.packages">Packages</a>
+                                </li>
+                                <li>
+                                    <a href="#results" data-i18n="nav.results">Results</a>
+                                </li>
+                                <li>
+                                    <a href="#international" data-i18n="nav.consult">Online Consult</a>
+                                </li>
+                                <li>
+                                    <a href="#contact" data-i18n="footer.bookNow">Book Now</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-3">
+                            <h6 class="footer-heading" data-i18n="nav.contact">Contact</h6>
+                            <ul class="footer-nav">
+                                <li>
+                                    <i class="bi bi-geo-alt me-2 text-gold"></i>
+                                    <span data-i18n="footer.loc">London, United Kingdom</span>
+                                </li>
+                                <li>
+                                    <i class="bi bi-telephone me-2 text-gold"></i>+44 (0) 20 1234 5678
+                                
+                                
+                                
+                                </li>
+                                <li>
+                                    <i class="bi bi-envelope me-2 text-gold"></i>hello@qmglowcenter.com
+                                
+                                
+                                
+                                </li>
+                                <li>
+                                    <i class="bi bi-clock me-2 text-gold"></i>
+                                    <span data-i18n="footer.hours">Mon–Sat: 9:00 AM – 7:00 PM</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <p class="mb-0 small" data-i18n="footer.copy">&amp;copy; 2026 QM Glow Center. All rights reserved.</p>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="footer-legal" data-i18n="footer.privacy">Privacy Policy</a>
+                            <a href="#" class="footer-legal" data-i18n="footer.terms">Terms of Service</a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+            <!-- WhatsApp Floating Button -->
+            <a
+    href="https://wa.me/44201234567?text=Hello%20QM%20Glow%20Center%2C%20I%20would%20like%20to%20book%20a%20consultation."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp"
+  >
+                <svg class="wa-icon"
+                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+                <span class="wa-label" data-i18n="wa.label">Chat with us</span>
+            </a>
+            <!-- Bootstrap 5 JS CDN -->
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+            <script src="script.js"></script>
+        </div>
+    </t>
+</t>
